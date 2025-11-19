@@ -1,0 +1,32 @@
+{
+    "cmake.configureOnOpen": true,
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.defaultVariants": {
+        "buildType": {
+            "default": "debug",
+            "description": "Build Type",
+            "choices": {
+                "debug": {
+                    "short": "Debug",
+                    "long": "Emit debug information without optimizations",
+                    "buildType": "Debug"
+                },
+                "release": {
+                    "short": "Release",
+                    "long": "Optimize for speed",
+                    "buildType": "Release"
+                }
+            }
+        }
+    },
+    "files.associations": {
+        "*.xosc": "xml",
+        "*.xodr": "xml"
+    },
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.errorSquiggles": "enabled",
+    "editor.formatOnSave": false,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false
+}
