@@ -1,6 +1,6 @@
 black==24.3.0
 cmakelang==0.6.13
-GitPython==3.1.41
+GitPython==3.1.47
 pyyaml==6.0.1
 pytest==7.1.2
 pytest-cov==3.0.0
